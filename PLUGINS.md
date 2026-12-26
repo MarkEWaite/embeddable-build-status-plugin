@@ -89,5 +89,4 @@
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Plugins%2Fthrottle-concurrent-builds-plugin%2Fmaster&subject=throttle+concurrent+builds)](https://ci.jenkins.io/job/Plugins/job/throttle-concurrent-builds-plugin/job/master/)
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Plugins%2Ftimestamper-plugin%2Fmaster&subject=timestamper)](https://ci.jenkins.io/job/Plugins/job/timestamper-plugin/job/master/)
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Plugins%2Ftrilead-api-plugin%2Fmain&subject=trilead+api)](https://ci.jenkins.io/job/Plugins/job/trilead-api-plugin/job/main/)
-[![Status](https://ci.jenkins.io/buildStatus/icon?job=Plugins%2Fvariant-plugin%2Fmaster&subject=variant)](https://ci.jenkins.io/job/Plugins/job/variant-plugin/job/master/)
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Plugins%2Fversionnumber-plugin%2Fmaster&subject=versionnumber)](https://ci.jenkins.io/job/Plugins/job/versionnumber-plugin/job/master/)
