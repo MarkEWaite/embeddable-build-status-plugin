@@ -1,4 +1,3 @@
-
 ## Core
 
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Core%2Facceptance-test-harness%2Fmaster&subject=acceptance+test+harness)](https://ci.jenkins.io/job/Core/job/acceptance-test-harness/job/master/)
@@ -12,6 +11,7 @@
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Packaging%2Fdocker%2Fmaster&subject=docker)](https://ci.jenkins.io/job/Packaging/job/docker/job/master/)
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Packaging%2Fdocker-agents%2Fmaster&subject=docker+agents)](https://ci.jenkins.io/job/Packaging/job/docker-agents/job/master/)
 [![Status](https://ci.jenkins.io/buildStatus/icon?job=Packaging%2Fdocker-ssh-agent%2Fmaster&subject=docker+ssh+agent)](https://ci.jenkins.io/job/Packaging/job/docker-ssh-agent/job/master/)
+[![Status](https://ci.jenkins.io/buildStatus/icon?job=Packaging%2Fpackaging%2Fmaster&subject=packaging)](https://ci.jenkins.io/job/Packaging/job/packaging/job/master/)
 
 ## Tools
 
